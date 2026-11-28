@@ -1,0 +1,39 @@
+# Firebase Config
+Assets/google-services.json
+Assets/google-services.json.meta
+Assets/StreamingAssets/google-services-desktop.json
+Assets/StreamingAssets/google-services-desktop.json.meta
+
+# Folder Cache & Build Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.vs/
+
+# File Build APK & Cache Unity 6
+*.apk
+*.aab
+*_BurstDebugInformation_DoNotShip/
+.utmp/
+
+# File Generate Visual Studio / IDE
+*.csproj
+*.sln
+.vsconfig
+
+# File konfigurasi Firebase hasil generate Android
+Assets/Plugins/Android/FirebaseApp.androidlib/res/values/google-services.xml
+
+# Binary SDK iOS/tvOS yang tidak terpakai & berukuran >100MB
+Assets/Plugins/iOS/
+Assets/Plugins/tvOS/
+
+# Binary Firebase SDK >100MB (Linux & macOS)
+Assets/Firebase/Plugins/x86_64/*.so
+Assets/Firebase/Plugins/x86_64/*.so.meta
+Assets/Firebase/Plugins/x86_64/*.bundle
+Assets/Firebase/Plugins/x86_64/*.bundle.meta
