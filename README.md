@@ -22,7 +22,6 @@ Proyek ini dikembangkan sebagai skripsi S1 Rekayasa Perangkat Lunak, Universitas
 - **Sinkronisasi real-time**: perubahan di satu perangkat langsung terlihat di perangkat lain.
 - Penataan perabotan dengan drag-and-drop.
 - Inventaris, misi aktif, dan dompet (*wallet*) yang tersimpan dan tersinkron lewat Firebase.
-- [Tambahkan fitur gameplay lain yang benar-benar ada.]
 
 ## Teknologi
 
@@ -81,5 +80,6 @@ Pada pengujian bersama responden, ketika dua pengguna menggerakkan objek yang sa
 Rekayasa Perangkat Lunak, Universitas Bina Sarana Informatika
 [GitHub](https://github.com/Zaqyemirul) | [Portofolio](https://zaqyemirul.github.io/Portfolio)
 
+## Lisensi
 Hak cipta © 2026 Zaqy Emirul Kamil. Seluruh hak dilindungi.
 Kode sumber disediakan untuk dilihat dan dipelajari. Penggunaan ulang, modifikasi, atau distribusi memerlukan izin tertulis dari pengembang.
