@@ -9,7 +9,7 @@ Proyek ini dikembangkan sebagai skripsi S1 Rekayasa Perangkat Lunak, Universitas
 
 | Bergabung dengan kode keluarga | Tampilan utama (anak) | Tampilan utama (orang tua) | Tas |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/login_ortu.png" width="220" alt="Bergabung dengan kode keluarga"> | <img src="docs/screenshots/halaman_utama.png" width="220" alt="Tampilan utama anak"> | <img src="docs/screenshots/halaman_Tamu.png" width="220" alt="Tampilan utama orang tua"> | <img src="docs/screenshots/panel_tas.png" width="220" alt="Panel tas"> |
+| <img src="docs/screenshots/login_ortu.png" width="220" alt="Bergabung dengan kode keluarga"> | <img src="docs/screenshots/halaman_utama.jpeg" width="220" alt="Tampilan utama anak"> | <img src="docs/screenshots/halaman_Tamu.png" width="220" alt="Tampilan utama orang tua"> | <img src="docs/screenshots/panel_tas.png" width="220" alt="Panel tas"> |
 
 | Menu misi | Misi aktif | Toko |
 | :---: | :---: | :---: |
